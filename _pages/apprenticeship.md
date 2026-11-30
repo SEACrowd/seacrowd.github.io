@@ -43,6 +43,9 @@ faq:
       This alone does NOT qualify you for the program. 
 
       However, speaking a language from Southeast Asia can help, especially if it informs your research interests. We encourage you to highlight any relevant language skills and how they connect to your research goals in your application.
+  - title: "How competitive is the program? / What's my chance of being accepted?"
+    content: |
+      In Batch 2026, the acceptance rate was **8.9%** (20 mentees from 225 applicants) across five projects. We expect Batch 2027 to be more competitive.
   - title: "Can I apply as a group/team?"
     content: |
       No, applications are individual. However, during the selection process, we may consider team dynamics and try to group mentees with complementary skills and interests.
@@ -63,6 +66,9 @@ faq:
   - title: "Is this program free?"
     content: |
       Yes, the program is completely **free to join** for all selected mentees. However, SEACrowd is a volunteer-run non-profit and can only provide limited compute funding. We rely on mentors' compute through their institutions, or external grants, and are looking for securing more grants for apprentice projects.
+  - title: "Do you cover compute for AI research?"
+    content: |
+      Only to a limited extent. SEACrowd is a volunteer-run non-profit, so our own compute funding is limited. Projects also rely on compute that mentors can access through their institutions, or on external grants. We are working to secure more grants for apprentice projects.
   - title: "Do I get paid? / Is there a stipend?"
     content: |
       The program is **unpaid**. However, mentees gain valuable research experience, mentorship, networking opportunities, and potential publication avenues.

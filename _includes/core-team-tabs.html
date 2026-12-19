@@ -1,0 +1,73 @@
+{% comment %}
+  Core team on the About page, one tab per term in _data/core_team.yml.
+  Tab markup and badges follow apprentice-project-tabs.html, but the tabs switch
+  in place (Bootstrap tabs) instead of linking to separate pages. Each term can
+  still be linked, e.g. /about.html#core-team-2023-2026 (assets/js/core-team-tabs.js).
+  Usage: {% include core-team-tabs.html %}
+{% endcomment %}
+{% assign terms = site.data.core_team %}
+{% assign default_term = terms | where: 'current', true | first %}
+{% if default_term == null %}
+  {% assign default_term = terms.first %}
+{% endif %}
+
+<ul class="nav nav-tabs mb-4 core-team-tabs" role="tablist">
+  {%- for term in terms -%}
+    {%- assign term_id = term.term | slugify | prepend: 'core-team-' -%}
+    {%- assign is_active = false -%}
+    {%- if term.term == default_term.term -%}
+      {%- assign is_active = true -%}
+    {%- endif -%}
+    {%- assign term_label = term.label | default: '' -%}
+    {%- assign badge_class = term.style_class | default: 'bg-secondary' -%}
+    <li class="nav-item" role="presentation">
+      <button
+        class="nav-link{% if is_active %} active{% endif %}"
+        id="{{ term_id }}-tab"
+        type="button"
+        role="tab"
+        data-bs-toggle="tab"
+        data-bs-target="#{{ term_id }}-pane"
+        aria-controls="{{ term_id }}-pane"
+        aria-selected="{{ is_active }}"
+      >
+        {{ term.term }}
+        {%- if term_label != '' -%}
+          <span class="badge ms-2 core-team-term-badge {{ badge_class }}">
+            {{- term_label -}}
+          </span>
+        {%- endif -%}
+      </button>
+    </li>
+  {%- endfor -%}
+</ul>
+
+<div class="tab-content">
+  {% for term in terms %}
+    {% assign term_id = term.term | slugify | prepend: 'core-team-' %}
+    <div
+      class="tab-pane fade{% if term.term == default_term.term %} show active{% endif %}"
+      id="{{ term_id }}-pane"
+      role="tabpanel"
+      aria-labelledby="{{ term_id }}-tab"
+      tabindex="0"
+    >
+      <div class="row g-4">
+        {% for member in term.members %}
+          {% assign person = site.people
+            | where: 'slug', member.person
+            | first
+          %}
+          {% if person %}
+            {% include person.html profile=person job=member.job %}
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  {% endfor %}
+</div>
+
+<script
+  defer
+  src="{{ '/assets/js/core-team-tabs.js' | relative_url }}"
+></script>

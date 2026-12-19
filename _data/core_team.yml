@@ -1,0 +1,66 @@
+# Core team terms shown as tabs on the About page (/about.html), newest first,
+# in the same style as the batch tabs on /apprentice-projects/.
+#
+# term:        tab label; also gives the tab its link, e.g. /about.html#core-team-2023-2026
+# label:       optional badge next to the tab label (e.g. "current")
+# style_class: badge colour while the tab is selected (default: bg-secondary)
+# current:     true for the tab that opens by default (otherwise the first term opens)
+# members:     cards are shown in this order
+#   person:    filename in _people/ without ".md"; name, photo, affiliation and
+#              links come from that profile
+#   job:       role during this term
+
+- term: "2026-2029"
+  label: current
+  style_class: bg-success
+  current: true
+  members:
+    - person: samuel-cahyawijaya
+      job: "Lead & SIGSEA President"
+    - person: peerat-limkonchotiwat
+      job: "Vice Lead & SIGSEA Secretary"
+    - person: alham-fikri-aji
+      job: "Research Steering and Communications"
+    - person: fajri-koto
+      job: "Research Steering and Communications"
+    - person: jan-christian-blaise-cruz
+      job: "Communications"
+    - person: my-chiffon-nguyen
+      job: "Communications (Web Design & Content)"
+
+- term: "2023-2026"
+  members:
+    - person: holy-lovenia
+      job: "Lead & SIGSEA President"
+    - person: fajri-koto
+      job: "Research Steering & SIGSEA Secretary"
+    - person: frederikus-hudi
+      job: "Treasurer"
+    - person: onno-p-kampman
+      job: "Funding Head"
+    - person: salsabil-maulana-akbar
+      job: "Secretary"
+    - person: alham-fikri-aji
+      job: "Research Steering Head"
+    - person: jan-christian-blaise-cruz
+      job: "Communications Head"
+    - person: jennifer-santoso
+      job: "Research Steering"
+    - person: samuel-cahyawijaya
+      job: "Research Steering"
+    - person: aye-hninn-khine
+      job: "Communications and Funding"
+    - person: carlos-rafael-catalan
+      job: "Communications"
+    - person: genta-indra-winata
+      job: "Communications"
+    - person: joseph-marvin-imperial
+      job: "Communications"
+    - person: my-chiffon-nguyen
+      job: "Communications (Web Design & Content)"
+    - person: patricia-nicole-monderin
+      job: "Communications"
+    - person: peerat-limkonchotiwat
+      job: "Communications"
+    - person: ruochen-zhang
+      job: "Communications"

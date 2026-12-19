@@ -268,3 +268,16 @@
     flex-shrink: 0;
   }
 }
+
+// Core team term tabs on the About page (_includes/core-team-tabs.html):
+// unselected tabs show a muted badge, as apprentice-project-tabs.html does
+// with "badge bg-light text-muted border".
+.core-team-tabs {
+  scroll-margin-top: calc(100px + 2rem); // clear the fixed navbar
+
+  .nav-link:not(.active) .core-team-term-badge {
+    background-color: rgba(var(--bs-light-rgb), 1) !important;
+    color: var(--bs-secondary-color) !important;
+    border: var(--bs-border-width) var(--bs-border-style) var(--bs-border-color);
+  }
+}

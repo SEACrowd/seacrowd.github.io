@@ -22,6 +22,15 @@ Brand new SEACrowd website in Jekyll and Boostrap 5.3.
 - If you don't have a profile yet, create a new markdown file with filename format: `first-last.md`. You first name can be multiple words (e.g., mary-ann-smith.md).
 - Add profile images to [assets/images/people](/assets/images/people)
 
+### Core Team
+
+The [About page](/about.html) shows the core team in one tab per term, newest first.
+Terms, members, their order and their roles are set in
+[\_data/core_team.yml](_data/core_team.yml); each member points to a profile in `_people/`
+by filename (without `.md`). To start a new term, add it at the top of that file, set
+`current: true` and `label: current` on it, and remove both from the previous term.
+Each tab has its own link, e.g. `/about.html#core-team-2023-2026`.
+
 ### Publication (including apprenticeship research)
 
 In `_bibliography/`:

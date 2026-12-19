@@ -9,6 +9,7 @@
   {% assign profile_site = current_profile.site
     | default: current_profile.website
   %}
+  {% assign profile_job = include.job | default: current_profile.job %}
   {% assign img_size = include.img_size | default: 'profile-thumbnail' %}
   {% assign image_src = '' %}
   {% if profile_image contains '://' %}
@@ -35,8 +36,8 @@
 
   <p class="name mb-0">{{ current_profile.name }}</p>
 
-  {% if current_profile.job and current_profile.job != '' %}
-    <p class="text-muted small m-1">{{ current_profile.job }}</p>
+  {% if profile_job and profile_job != '' %}
+    <p class="text-muted small m-1">{{ profile_job }}</p>
   {% endif %}
   {% if current_profile.affiliation and current_profile.affiliation != '' %}
     <i class="text-muted small mb-1"> {{ current_profile.affiliation }} </i>
